@@ -1,0 +1,44 @@
+//全局样式
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+.fl{
+  float: left;
+}
+.fr{
+  float: right;
+}
+.clearfix{
+  &:after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+}
+.ml20{
+  margin-left: 20px;
+}
+.mr20{
+  margin-right: 20px;
+}
+.mt20{
+  margin-top: 20px;
+}
+.mb20{
+  margin-bottom: 20px;
+}
+// 隐藏滚动条
+::-webkit-scrollbar{
+  display: none;
+}
+body{
+  background-color: #f1f2f6;
+}
